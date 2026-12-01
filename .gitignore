@@ -4,3 +4,10 @@
 /target
 Cargo.lock
 cs2-dumper.exe
+/zula-offset-dumper/bin
+/zula-offset-dumper/obj
+/zula-offset-dumper/build
+/zula-offset-dumper/.vs
+/zula-offset-dumper/*.user
+/zula-offset-dumper/offsets.h
+/zula-offset-dumper/offsets.txt
